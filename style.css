@@ -1,0 +1,718 @@
+body {
+  background-color: hsl(202, 86%, 94%);
+  height: 100vh;
+  display: grid;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 0px;
+  margin-right: 20px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.heading p {
+  color: hsl(200, 24%, 40%);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 0.5px;
+}
+.calculator {
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+  width: 900px;
+  margin-left: 250px;
+  margin-top: 150px;
+  background-color: white;
+  border-top-left-radius: 20px;
+  border-bottom-left-radius: 20px;
+  border-top-right-radius: 30px;
+  border-bottom-right-radius: 30px;
+  box-shadow: 0px 10px 20px hsl(202, 55%, 16%, 0.2);
+}
+.input {
+  background-color: white;
+  height: 500px;
+  width: 450px;
+  flex-wrap: wrap;
+  padding: 0;
+}
+
+h1 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(202, 55%, 16%);
+  font-weight: 700;
+  font-size: 17px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  margin-left: 20px;
+  margin-top: 25px;
+  margin-bottom: 0px;
+}
+p {
+  color: hsl(200, 24%, 40%);
+  font-size: 13px;
+  font-weight: 500;
+  margin-left: 20px;
+  margin-top: 28px;
+  margin-bottom: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.mortgage-amount {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  margin-left: 20px;
+  margin-top: 2px;
+  border: solid 1px;
+  width: 360px;
+  border-color: hsl(200, 26%, 54%);
+  border-radius: 5px;
+  height: 35px;
+}
+.mortgage-amount:hover {
+  cursor: pointer;
+  border-color: black;
+}
+.mortgage-amount input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+.mortgage-amount:focus-within {
+  border-color: hsl(61, 70%, 52%);
+}
+
+.mortgage-amount:focus-within .pound {
+  background: hsl(61, 70%, 52%);
+  color: white;
+}
+.mortgage-amount:focus-within .pound p {
+  color: black;
+}
+.pound {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  background-color: hsl(202, 86%, 94%);
+}
+.pound p {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+.mortgage-term {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  margin-left: 20px;
+  margin-top: 2px;
+  border: solid 1px;
+  width: 170px;
+  border-color: hsl(200, 26%, 54%);
+  border-radius: 5px;
+  height: 35px;
+}
+.mortgage-term:hover {
+  border-color: black;
+  cursor: pointer;
+}
+.mortgage-term input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+.years {
+  display: flex;
+  padding: 8px 12px;
+  background-color: hsl(202, 86%, 94%);
+  align-items: center;
+  color: hsl(200, 26%, 54%);
+}
+.years p {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+.mortgage-term:focus-within {
+  border-color: hsl(61, 70%, 52%);
+}
+.mortgage-term:focus-within .years {
+  background: hsl(61, 70%, 52%);
+  color: black;
+}
+.interest-rate:focus-within {
+  border-color: hsl(61, 70%, 52%);
+}
+.interest-rate:focus-within .percent {
+  background: hsl(61, 70%, 52%);
+  color: black;
+}
+.interest-rate:focus-within .percent p {
+  color: black;
+}
+.heading-2 {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 159px;
+  gap: 3px;
+}
+.input-2 {
+  display: flex;
+}
+.interest-rate {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  margin-left: 20px;
+  margin-top: 2px;
+  border: solid 1px;
+  width: 170px;
+  border-color: hsl(200, 26%, 54%);
+  border-radius: 5px;
+  height: 35px;
+}
+.interest-rate:hover {
+  border-color: black;
+  cursor: pointer;
+}
+.interest-rate input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+.percent {
+  display: flex;
+  padding: 8px 12px;
+  background-color: hsl(202, 86%, 94%);
+  align-items: center;
+  color: hsl(200, 26%, 54%);
+}
+.percent p {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+.repayment {
+  display: flex;
+  width: 360px;
+  height: 30px;
+  border: solid 1px;
+  padding: 3px;
+  flex-direction: row;
+  margin-left: 20px;
+  border-color: hsl(200, 26%, 54%);
+  border-radius: 5px;
+}
+.repayment:hover {
+  cursor: pointer;
+  border-color: hsl(61, 70%, 52%);
+}
+.repayment label {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-left: 13px;
+  color: hsl(202, 55%, 16%);
+}
+.interest {
+  display: flex;
+  width: 360px;
+  height: 30px;
+  border: solid 1px;
+  padding: 3px;
+  flex-direction: row;
+  margin-left: 20px;
+  margin-top: 10px;
+  border-color: hsl(200, 26%, 54%);
+  border-radius: 5px;
+}
+.interest:hover {
+  cursor: pointer;
+  border-color: hsl(61, 70%, 52%);
+}
+.interest label {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-left: 13px;
+  color: hsl(202, 55%, 16%);
+}
+.interest:focus-within {
+  border-color: #8c9b04;
+  background-color: #e9e9aa;
+}
+.repayment:focus-within {
+  border-color: #8c9b04;
+  background-color: #e9e9aa;
+}
+input[type="radio"] {
+  accent-color: hsl(61, 70%, 52%);
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.calculate {
+  display: flex;
+  margin-left: 20px;
+  margin-top: 35px;
+}
+.calculate button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(61, 70%, 52%);
+  border: none;
+  border-radius: 30px;
+  width: 260px;
+  height: 40px;
+  cursor: pointer;
+  padding-left: 3px;
+}
+.calculate button:hover {
+  background-color: hsl(61, 54%, 80%);
+  transition: background-color 0.5s ease;
+}
+.calculate .calc {
+  border-radius: 5px;
+  padding: 8px;
+  margin-right: 5px;
+}
+.calc img {
+  display: flex;
+  width: 23px;
+}
+.calculate .words p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(202, 55%, 16%);
+  font-weight: 700;
+  font-size: 14px;
+  margin: 0;
+}
+.result {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  background-color: hsl(202, 55%, 16%);
+  height: 500px;
+  width: 400px;
+  overflow: hidden;
+  border-bottom-left-radius: 50px;
+  border-top-right-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+.shown-here {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.text-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.shown-here h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: white;
+  font-weight: 700;
+  font-size: 20px;
+  margin: 0;
+}
+.shown-here p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(200, 24%, 40%);
+  font-weight: 500;
+  font-size: 13px;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.answer h2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: white;
+  font-weight: 700;
+  font-size: 20px;
+  margin-left: 20px;
+}
+.answer p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(200, 24%, 40%);
+  font-weight: 500;
+  font-size: 13px;
+  margin-top: 0px;
+}
+.answer {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+  margin-top: 17px;
+  width: 100%;
+  margin-left: 30px;
+}
+
+.monthly {
+  display: flex;
+  flex-direction: column;
+  background-color: hsl(201, 59%, 10%);
+  height: 250px;
+  width: 350px;
+  margin-top: 30px;
+  margin-left: 15px;
+  border-top: 4px solid hsl(61, 70%, 52%);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+.monthly p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(200, 24%, 40%);
+  font-weight: 500;
+  font-size: 13px;
+  margin-top: 25px;
+}
+.monthly p2 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(61, 70%, 52%);
+  font-weight: 700;
+  font-size: 40px;
+  margin-top: 8px;
+  margin-left: 20px;
+}
+.monthly p3 {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: white;
+  font-weight: 700;
+  font-size: 20px;
+  margin-top: 8px;
+  margin-left: 20px;
+}
+.ans {
+  margin-left: 8px;
+}
+.total {
+  width: 320px;
+  margin-top: 30px;
+  margin-left: 13px;
+  border-top: 1px solid hsl(202, 55%, 16%);
+}
+.error {
+  background-color: white;
+  height: 500px;
+  width: 450px;
+  flex-wrap: wrap;
+  padding: 0;
+}
+.heading2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 0px;
+  margin-right: 20px;
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+.heading2 p {
+  color: hsl(200, 24%, 40%);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 0.5px;
+}
+.mortgage-amount2 {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  margin-left: 20px;
+  margin-top: 2px;
+  border: solid 1px;
+  width: 360px;
+  border-color: hsl(4, 69%, 50%);
+  border-radius: 5px;
+  height: 35px;
+}
+.mortgage-amount2 input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+}
+.pound2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  background-color: hsl(4, 69%, 50%);
+}
+.pound2 p {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  color: white;
+}
+.error p3 {
+  color: hsl(4, 69%, 50%);
+  font-size: 11px;
+  font-weight: 500;
+  margin-left: 20px;
+  margin-top: 30px;
+  margin-bottom: 8px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+.heading-22 {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 159px;
+  gap: 30px;
+}
+.input-22 {
+  display: flex;
+}
+.mortgage-term2 {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  margin-left: 20px;
+  margin-top: 2px;
+  border: solid 1px;
+  width: 170px;
+  border-color: hsl(4, 69%, 50%);
+  border-radius: 5px;
+  height: 35px;
+}
+.mortgage-term2 input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+  flex: 1;
+  min-width: 0;
+}
+.years2 {
+  display: flex;
+  padding: 8px 12px;
+  background-color: hsl(4, 69%, 50%);
+  align-items: center;
+  color: white;
+}
+.years2 p {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+.interest-rate2 {
+  display: flex;
+  align-items: stretch;
+  overflow: hidden;
+  margin-left: 20px;
+  margin-top: 2px;
+  border: solid 1px;
+  width: 170px;
+  border-color: hsl(4, 69%, 50%);
+  border-radius: 5px;
+  height: 35px;
+}
+.interest-rate2 input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 8px;
+  font-size: 16px;
+  flex: 1;
+  min-width: 0;
+}
+.percent2 {
+  display: flex;
+  padding: 8px 12px;
+  background-color: hsl(4, 69%, 50%);
+  align-items: center;
+  color: hsl(200, 26%, 54%);
+}
+.percent2 p {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  color: white;
+}
+.field {
+  display: flex;
+  width: 100%;
+  gap: 70px;
+}
+.field p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(4, 69%, 50%);
+  font-weight: 500;
+  font-size: 11px;
+  margin-left: 20px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+.calculate2 {
+  display: flex;
+  margin-left: 20px;
+  margin-top: 20px;
+}
+.calculate2 button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(61, 70%, 52%);
+  border: none;
+  border-radius: 30px;
+  width: 260px;
+  height: 40px;
+  cursor: pointer;
+  padding-left: 3px;
+}
+.calculate2 button:hover {
+  background-color: hsl(61, 54%, 80%);
+  transition: background-color 0.5s ease;
+}
+.calculate2 .calc2 {
+  border-radius: 5px;
+  padding: 8px;
+  margin-right: 5px;
+}
+.calc2 img {
+  display: flex;
+  width: 23px;
+}
+.calculate2 .words2 p {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  color: hsl(202, 55%, 16%);
+  font-weight: 700;
+  font-size: 14px;
+  margin: 0;
+}
+.hidden {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background-color: hsl(202, 86%, 94%);
+  }
+
+  .calculator {
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 20px;
+    box-shadow: none;
+  }
+
+  .input,
+  .error {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    border-radius: 0;
+  }
+
+  .result {
+    width: 100%;
+    height: auto;
+    border-radius: 0 0 20px 20px;
+    padding: 20px;
+  }
+
+  .mortgage-amount,
+  .mortgage-amount2,
+  .repayment,
+  .interest {
+    width: 330px;
+  }
+  .mortgage-term,
+  .interest-rate,
+  .mortgage-term2,
+  .interest-rate2 {
+    width: 154px;
+  }
+  .heading,
+  .heading2 {
+    margin-top: 0px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .heading p,
+  .heading2 p {
+    margin-top: 10px;
+  }
+  .calculate,
+  .calculate2 {
+    width: 100%;
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  .calculate button,
+  .calculate2 button {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .monthly {
+    width: 100%;
+    max-width: 350px;
+    margin: 20px auto;
+  }
+
+  .answer {
+    margin-left: 0;
+    width: 100%;
+  }
+  .field {
+    gap: 54px;
+  }
+  .heading-22 {
+    margin-right: 125px;
+  }
+}
